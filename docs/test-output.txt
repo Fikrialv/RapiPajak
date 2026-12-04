@@ -1,0 +1,74 @@
+
+> casc-rapipajak@0.1.0 test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: seed has 2 pass 3 review, delta 50k
+ok 1 - seed has 2 pass 3 review, delta 50k
+  ---
+  duration_ms: 1.506501
+  type: 'test'
+  ...
+# Subtest: correction updates count
+ok 2 - correction updates count
+  ---
+  duration_ms: 0.354337
+  type: 'test'
+  ...
+# Subtest: duplicate held
+ok 3 - duplicate held
+  ---
+  duration_ms: 0.201095
+  type: 'test'
+  ...
+# Subtest: missing source row and source reference cannot pass
+ok 4 - missing source row and source reference cannot pass
+  ---
+  duration_ms: 0.209898
+  type: 'test'
+  ...
+# Subtest: invalid period rejected
+ok 5 - invalid period rejected
+  ---
+  duration_ms: 0.106562
+  type: 'test'
+  ...
+# Subtest: CSV quoted comma and escaped quotes round trip
+ok 6 - CSV quoted comma and escaped quotes round trip
+  ---
+  duration_ms: 1.34049
+  type: 'test'
+  ...
+# Subtest: CSV header and shape invalid rejected
+ok 7 - CSV header and shape invalid rejected
+  ---
+  duration_ms: 0.268957
+  type: 'test'
+  ...
+# Subtest: CSV formula escaped
+ok 8 - CSV formula escaped
+  ---
+  duration_ms: 0.31029
+  type: 'test'
+  ...
+# Subtest: Gemini disabled and arbitrary payload refused
+ok 9 - Gemini disabled and arbitrary payload refused
+  ---
+  duration_ms: 0.379806
+  type: 'test'
+  ...
+# Subtest: Gemini mock success and provider error
+ok 10 - Gemini mock success and provider error
+  ---
+  duration_ms: 1.223923
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 59.380399

@@ -1,0 +1,11 @@
+{
+  "valid": true,
+  "pass_count": 2,
+  "review": 3,
+  "review_ids": [
+    "RP-02-02",
+    "RP-02-03",
+    "RP-02-04"
+  ],
+  "amount_delta": 50000
+}
